@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bienvenidos a Ventas Valhalla</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <img src="logo.png" alt="Logo de Valhalla" />
+      <h1 id="titulo_principal">
+        Valhalla, la tienda más vikinga de todo Latinoamérica
+      </h1>
+
+      <div id="indice" class="titular">
+        <h2>Navega por nuestros 9 reinos</h2>
+        <nav id="navegacion">
+          <ul>
+            <li><a href="#sobre-nosotros">Quiénes somos</a></li>
+            <li><a href="#tipos-de-articulos">Tipos de artículos</a></li>
+            <li><a href="#artesanos">Nuestros artesanos</a></li>
+            <li><a href="#catalogo">Catálogo actual</a></li>
+            <li><a href="index2.html">Producto estrella de temporada</a></li>
+            <li><a href="#horarios">Horarios de atención</a></li>
+            <li><a href="#ubicacion">Dónde estamos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="sobre-nosotros">
+        <h2>Nuestra Historia</h2>
+        <p>
+          Desde 1910 somos un emprendimiento de descendientes de los primeros
+          habitantes islandeses que migraron a Latinoamérica hace miles de años.
+          Vendemos artículos y elementos variados dignos de un vikingo.
+        </p>
+      </section>
+
+      <section id="tipos-de-articulos">
+        <h2>Nuestros Artículos</h2>
+        <p>
+          Somos herreros, artesanos y hechiceros de la cuna más noble vikinga.
+          Tenemos armas, ropajes, runas, artilugios y toda la panoplia necesaria
+          para ir al Valhalla.
+        </p>
+      </section>
+
+      <section id="artesanos">
+        <h2>Nuestros artesanos</h2>
+        <p>
+          Son los mejores vikingos, traídos por las valquirias para ofrecerles
+          lo mejor de lo mejor: los enanos Brock y Eitry, que forjaron el
+          martillo de Thor y el jabalí de oro de Freyr.
+        </p>
+      </section>
+
+      <section id="catalogo">
+        <h2>
+          Nuestro catálogo actual de tiempo limitado
+          <strong>"Spring Season"</strong>
+        </h2>
+
+        <div class="articulos">
+          <img src="martillo.jpg" alt="Martillo Mjolnir" />
+          <h3>Mjolnir</h3>
+          <span>Sentite como un verdadero rey del trueno</span><br />
+          <button>100 Oros</button>
+        </div>
+
+        <div class="articulos">
+          <img src="armadura.jpg" alt="Armadura de valquiria" />
+          <h3>Armadura de valquiria</h3>
+          <span>Guía a las almas perdidas al Valhalla</span><br />
+          <button>500 Oros</button>
+        </div>
+
+        <div class="articulos">
+          <img src="runa.jpg" alt="Runas mágicas" />
+          <h3>Runas mágicas</h3>
+          <span>No te saques el ojo como Odín leyéndolas</span><br />
+          <button>458 Oros</button>
+        </div>
+
+        <div class="articulos">
+          <img src="tapices.jpg" alt="Tapices mágicos" />
+          <h3>Tapices interdimensionales</h3>
+          <span>Ponelos, armate y suerte en tu viaje</span>
+          <br />
+          <button>Suerte + 10 Oros por envío</button>
+        </div>
+      </section>
+
+      <section id="horarios">
+        <table>
+          <thead>
+            <tr>
+              <th>Días hábiles</th>
+              <th>Feriados</th>
+              <th>Días mágicos</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>De 12 del ocaso a 15 del cuarto menguante</td>
+              <td>
+                Si las valquirias lo permiten, se abrirá 15 ciclos durante el
+                ocaso
+              </td>
+              <td>Odín atiende durante toda la festividad</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="ubicacion">
+        <h2>Dónde encontrarnos</h2>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.9668728047475!2d-58.46945778476927!3d-34.68223526793562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccd3b7e1e6e03%3A0xe1f64a1b3c9f5e4c!2sEjemplo%20de%20Lugar!5e0!3m2!1ses!2sar!4v1719081532678!5m2!1ses!2sar"
+          width="600"
+          height="450"
+          style="border: 0"
+        >
+        </iframe>
+      </section>
+    </main>
+    <footer>
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <form id="form-contacto">
+          <input
+            type="text"
+            class="campo-formulario"
+            name="nombre"
+            placeholder="Nombre"
+            required
+          />
+          <input
+            type="email"
+            class="campo-formulario"
+            name="email"
+            placeholder="Email"
+            required
+          />
+          <textarea
+            class="campo-formulario"
+            name="mensaje"
+            placeholder="Mensaje"
+            required
+          ></textarea>
+          <button type="submit" id="boton-enviar">Enviar</button>
+        </form>
+        <p class="final">
+          Instagram: @Valhala_Forje <br />
+          Telefono: 0+54 911 2389 - 3566 <br />
+          Email: Valhala@VikingMail.com.vik <br />
+        </p>
+      </section>
+      <h2>Copyright 2025 ®MarcoGreViking</h2>
+    </footer>
+  </body>
+</html>
